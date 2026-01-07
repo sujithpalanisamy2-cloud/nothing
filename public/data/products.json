@@ -1,0 +1,76 @@
+[
+  {
+    "id": 1,
+    "name": "Premium Wireless Headphones",
+    "category": "Electronics",
+    "price": 299,
+    "commission": "15%",
+    "rating": 4.8,
+    "reviews": 1240,
+    "image_url": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400&h=300&fit=crop",
+    "affiliate_link": "https://example.com/affiliate/headphones",
+    "merchant": "TechStore Pro",
+    "trending": true
+  },
+  {
+    "id": 2,
+    "name": "Organic Skincare Bundle",
+    "category": "Beauty",
+    "price": 89,
+    "commission": "25%",
+    "rating": 4.9,
+    "reviews": 856,
+    "image_url": "https://images.unsplash.com/photo-1556228720-195a672e8a03?w=400&h=300&fit=crop",
+    "affiliate_link": "https://example.com/affiliate/skincare",
+    "merchant": "GlowNaturals"
+  },
+  {
+    "id": 3,
+    "name": "Smart Fitness Tracker",
+    "category": "Fitness",
+    "price": 199,
+    "commission": "20%",
+    "rating": 4.7,
+    "reviews": 2103,
+    "image_url": "https://images.unsplash.com/photo-1575219654221-a14b46c28d86?w=400&h=300&fit=crop",
+    "affiliate_link": "https://example.com/affiliate/fitness-tracker",
+    "merchant": "FitTech",
+    "trending": true
+  },
+  {
+    "id": 4,
+    "name": "Professional Coffee Maker",
+    "category": "Home",
+    "price": 549,
+    "commission": "12%",
+    "rating": 4.6,
+    "reviews": 743,
+    "image_url": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=400&h=300&fit=crop",
+    "affiliate_link": "https://example.com/affiliate/coffee-maker",
+    "merchant": "BrewMaster"
+  },
+  {
+    "id": 5,
+    "name": "Designer Laptop Backpack",
+    "category": "Fashion",
+    "price": 129,
+    "commission": "30%",
+    "rating": 4.5,
+    "reviews": 945,
+    "image_url": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=400&h=300&fit=crop",
+    "affiliate_link": "https://example.com/affiliate/backpack",
+    "merchant": "StyleCarry"
+  },
+  {
+    "id": 6,
+    "name": "Bluetooth Gaming Controller",
+    "category": "Gaming",
+    "price": 79,
+    "commission": "18%",
+    "rating": 4.4,
+    "reviews": 1567,
+    "image_url": "https://images.unsplash.com/photo-1570303345338-e1f0eddf4946?w=400&h=300&fit=crop",
+    "affiliate_link": "https://example.com/affiliate/controller",
+    "merchant": "GameZone"
+  }
+]
